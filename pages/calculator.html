@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Price Estimator | Interior Expert</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <img src="../assets/images/logo.png" alt="Logo">
+            </a>
+            <a href="../index.html" class="btn btn-outline-dark">Back to Home</a>
+        </div>
+    </nav>
+
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 text-center mb-5">
+                <h1>Estimate Your Budget</h1>
+                <p class="lead">Select your requirement to get an instant quote.</p>
+            </div>
+            
+            <div class="col-md-6">
+                <div class="bg-white p-5 shadow rounded">
+                    
+                    <label class="fw-bold mb-2">1. Apartment Size</label>
+                    <select id="size" class="form-select mb-4 p-3">
+                        <option value="0">-- Select Size --</option>
+                        <option value="150000">1 BHK (Essential)</option>
+                        <option value="350000">2 BHK (Standard)</option>
+                        <option value="600000">3 BHK (Premium)</option>
+                        <option value="1000000">Villa (Luxury)</option>
+                    </select>
+
+                    <label class="fw-bold mb-2">2. Finish Quality</label>
+                    <select id="quality" class="form-select mb-4 p-3">
+                        <option value="0">-- Select Quality --</option>
+                        <option value="1">Standard (Laminate)</option>
+                        <option value="1.5">Premium (Acrylic)</option>
+                        <option value="2">Luxury (PU/Veneer)</option>
+                    </select>
+
+                    <button type="button" class="btn btn-warning w-100 py-3 fw-bold" onclick="calculatePrice()">Show Price</button>
+
+                    <div id="result-box" class="mt-4 p-4 text-center text-white bg-dark rounded" style="display:none;">
+                        <p class="mb-0">Estimated Cost:</p>
+                        <h2 id="final-price" class="fw-bold display-4 text-warning">₹ 0</h2>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function calculatePrice() {
+            // Debugging: This tells us if the button was clicked
+            console.log("Button Clicked");
+
+            // 1. Get Elements
+            var sizeSelect = document.getElementById('size');
+            var qualitySelect = document.getElementById('quality');
+            var resultBox = document.getElementById('result-box');
+            var priceText = document.getElementById('final-price');
+
+            // 2. Get Values
+            var sizeValue = parseInt(sizeSelect.value);
+            var qualityValue = parseFloat(qualitySelect.value);
+
+            // 3. Check if 0
+            if (sizeValue === 0 || qualityValue === 0) {
+                alert("Please select both options!");
+                return;
+            }
+
+            // 4. Calculate
+            var total = sizeValue * qualityValue;
+
+            // 5. Format to INR
+            var formatted = total.toLocaleString('en-IN', {
+                style: 'currency',
+                currency: 'INR',
+                maximumFractionDigits: 0
+            });
+
+            // 6. Show Result
+            priceText.innerText = formatted;
+            resultBox.style.display = 'block';
+        }
+    </script>
+
+</body>
+</html>

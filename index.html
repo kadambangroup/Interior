@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interior Expert | Premium Designs</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/images/logo.png" alt="Interior Expert Logo">
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navContent">
+                <ul class="navbar-nav ms-auto align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" data-bs-toggle="dropdown">Services</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="services/modular-kitchen.html">Modular Kitchens</a></li>
+                            <li><a class="dropdown-item" href="services/wardrobes.html">Wardrobes</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="pages/calculator.html">Price Estimator</a></li>
+                    <li class="nav-item"><a class="btn btn-brand ms-3" href="pages/contact.html">Get Quote</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-giant">
+        <div class="container text-center">
+            <h1 class="display-3 fw-bold">Transform Your Home.</h1>
+            <p class="lead mb-4">India's Most Trusted Interior Brand. 45-Day Move-in Guarantee.</p>
+            <a href="pages/calculator.html" class="btn btn-brand btn-lg">Calculate Cost</a>
+        </div>
+    </header>
+
+   <!-- <div class="container lead-container">
+        <div class="bg-white p-4 p-lg-5 rounded shadow-lg">
+            <div class="row align-items-center">
+                
+                <div class="col-lg-4 mb-3 mb-lg-0">
+                    <h3 class="font-serif">Get a Free Estimate</h3>
+                    <p class="text-muted mb-0">Fill this form to talk to an expert.</p>
+                </div>
+
+                <div class="col-lg-8">
+                    <form onsubmit="sendLeadToWhatsApp(event)" class="row g-3">
+                        <div class="col-md-5">
+                            <input type="text" id="clientName" class="form-control p-3" placeholder="Name" style="border:1px solid #ddd;" required>
+                        </div>
+                        <div class="col-md-4">
+                            <input type="tel" id="clientPhone" class="form-control p-3" placeholder="Phone Number" style="border:1px solid #ddd;" required>
+                        </div>
+                        <div class="col-md-3">
+                            <button type="submit" class="btn btn-dark w-100 p-3 fw-bold">Get Call Back</button>
+                        </div>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </div> -->
+    <div class="container lead-container">
+        <div class="bg-white p-4 p-lg-5 rounded shadow-lg">
+            <div class="row align-items-center">
+                
+                <div class="col-lg-4 mb-3 mb-lg-0">
+                    <h3 class="font-serif">Get a Free Estimate</h3>
+                    <p class="text-muted mb-0">Fill this form to talk to an expert.</p>
+                </div>
+
+                <div class="col-lg-8">
+                    <div class="row g-3">
+                        <div class="col-md-5">
+                            <input type="text" id="quickName" class="form-control p-3" placeholder="Name" style="border:1px solid #ddd;">
+                        </div>
+                        <div class="col-md-4">
+                            <input type="tel" id="quickPhone" class="form-control p-3" placeholder="Phone Number" style="border:1px solid #ddd;">
+                        </div>
+                        <div class="col-md-3">
+                            <button type="button" class="btn btn-dark w-100 p-3 fw-bold" onclick="sendToWhatsApp()">Get Call Back</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2>Our Expertise</h2>
+                <p>One-stop solution for all your interior needs.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600" alt="Kitchen">
+                        <h4>Modular Kitchens</h4>
+                        <a href="services/modular-kitchen.html" class="btn btn-outline-dark mt-3">View Designs</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=600" alt="Wardrobe">
+                        <h4>Wardrobes</h4>
+                        <a href="services/wardrobes.html" class="btn btn-outline-dark mt-3">View Designs</a>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="service-card">
+                        <img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=600" alt="Living">
+                        <h4>Living Rooms</h4>
+                        <a href="#" class="btn btn-outline-dark mt-3">View Designs</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <img src="assets/images/logo.png" alt="Logo" height="40" style="background:white; padding:5px; margin-bottom:15px;">
+                    <p>Creating luxury homes since 2010. We deliver happiness.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="pages/calculator.html">Price Calculator</a></li>
+                        <li><a href="pages/contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact</h5>
+                    <p>+91-9043672462</p>
+                    <p>Bengaluru, India</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/919043672462" class="whatsapp-float"><i class="fab fa-whatsapp"></i></a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+<script>
+        function sendToWhatsApp() {
+            // 1. Get the values
+            var name = document.getElementById('quickName').value;
+            var phone = document.getElementById('quickPhone').value;
+
+            // 2. Check if empty
+            if(name === "" || phone === "") {
+                alert("Please enter your Name and Phone Number.");
+                return;
+            }
+
+            // 3. Your Phone Number (Change this!)
+            var myNumber = "919043672462"; 
+
+            // 4. Create Message
+            var message = "New Lead from Website:%0A" + 
+                          "Name: " + name + "%0A" + 
+                          "Phone: " + phone;
+
+            // 5. Open WhatsApp
+            var url = "https://wa.me/" + myNumber + "?text=" + message;
+            window.open(url, '_blank');
+        }
+    </script>
+
+</body>
+</html>
